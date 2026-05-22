@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raw Space — Food. Planet. Experience.</title>
+<meta name="description" content="Raw Space gives food strategy a seat at the table. We help organisations use food to drive culture, performance, experience and long-term commercial value.">
+
+<!-- Open Graph / social previews -->
+<meta property="og:title" content="Raw Space — Food. Planet. Experience.">
+<meta property="og:description" content="Giving food strategy a seat at the table. Our site is coming soon.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rawspace.world">
+
+<!-- Monogram favicon -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231C2318'/%3E%3Ctext x='8' y='22' font-family='Georgia,serif' font-size='14' fill='%23F3F0E7'%3ER%3C/text%3E%3Ctext x='18' y='22' font-family='Georgia,serif' font-size='14' fill='%23F3F0E7'%3ES%3C/text%3E%3Cline x1='16' y1='9' x2='16' y2='23' stroke='%23B89B66' stroke-width='1'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --cream:        #F3F0E7;
+    --cream-strip:  #ECE8DB;
+    --ink:          #1C2318;
+    --ink-soft:     #4C5142;
+    --green-deep:   #161D10;
+    --green-deep-2: #1F2715;
+    --gold:         #B89B66;
+    --gold-soft:    #C3A86F;
+    --line:         #CFC9B8;
+    --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+    --sans:  "Montserrat", system-ui, sans-serif;
+  }
+
+  *{ box-sizing:border-box; margin:0; padding:0; }
+
+  html{ scroll-behavior:smooth; }
+
+  body{
+    font-family:var(--sans);
+    color:var(--ink);
+    background:var(--cream);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+
+  /* ---------- HERO / TOP SECTION ---------- */
+  .top{
+    display:grid;
+    grid-template-columns:1.05fr 1fr;
+    min-height:78vh;
+  }
+
+  .top__content{
+    padding:clamp(2rem,5vw,4.5rem) clamp(1.5rem,4vw,4rem);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+  }
+
+  .logo{
+    width:74px; height:74px;
+    border:1.5px solid var(--ink);
+    display:flex; align-items:center; justify-content:center;
+    gap:.5rem;
+    font-family:var(--serif);
+    font-size:1.45rem;
+    margin-bottom:clamp(1.5rem,4vw,2.4rem);
+  }
+  .logo span{ color:var(--gold); font-weight:300; }
+
+  .brand{
+    font-family:var(--serif);
+    font-weight:500;
+    font-size:clamp(3.2rem,8vw,5.6rem);
+    line-height:.96;
+    letter-spacing:.06em;
+    margin-bottom:1.1rem;
+  }
+
+  .tagline{
+    font-size:.78rem;
+    letter-spacing:.32em;
+    font-weight:500;
+    color:var(--ink);
+    margin-bottom:2rem;
+  }
+
+  .rule{
+    width:46px; height:1px;
+    background:var(--ink-soft);
+    margin-bottom:1.8rem;
+  }
+
+  .headline{
+    font-family:var(--serif);
+    font-weight:400;
+    font-size:clamp(2rem,4.4vw,3rem);
+    line-height:1.12;
+    margin-bottom:1.5rem;
+  }
+
+  .lede{
+    font-size:1rem;
+    font-weight:300;
+    color:var(--ink-soft);
+    max-width:30rem;
+    margin-bottom:2rem;
+  }
+
+  .pillars-inline{
+    font-size:.72rem;
+    letter-spacing:.18em;
+    font-weight:600;
+    line-height:2;
+    color:var(--ink);
+    margin-bottom:2.6rem;
+  }
+  .pillars-inline .dot{ color:var(--gold); margin:0 .5rem; }
+
+  .coming{
+    display:flex; align-items:center; gap:1rem;
+    color:var(--gold);
+    font-size:.78rem; letter-spacing:.28em; font-weight:500;
+  }
+  .coming svg{ width:34px; height:34px; }
+
+  .top__media{
+    background:
+      radial-gradient(120% 120% at 70% 20%, #DDE0CF 0%, #C9CDB6 45%, #A9AE8E 100%);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:320px;
+  }
+  /* Drop a file named hero.jpg next to index.html and it appears here. */
+  .top__media{ background-image:url("hero.jpg"); }
+
+  /* ---------- FEATURE STRIP ---------- */
+  .features{
+    background:var(--cream-strip);
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    padding:clamp(2.4rem,5vw,3.6rem) clamp(1rem,3vw,2.5rem);
+  }
+  .feature{
+    text-align:center;
+    padding:0 clamp(.8rem,2vw,1.8rem);
+    border-right:1px solid var(--line);
+  }
+  .feature:last-child{ border-right:none; }
+  .feature__icon{
+    color:var(--ink);
+    height:48px; display:flex; align-items:center; justify-content:center;
+    margin-bottom:1.4rem;
+  }
+  .feature__icon svg{ width:40px; height:40px; }
+  .feature__title{
+    font-size:.74rem; letter-spacing:.18em; font-weight:600;
+    line-height:1.5; margin-bottom:1rem;
+  }
+  .feature__desc{
+    font-size:.86rem; font-weight:300; color:var(--ink-soft);
+    line-height:1.7; max-width:15rem; margin:0 auto;
+  }
+
+  /* ---------- CONNECT BAND ---------- */
+  .connect{
+    position:relative;
+    overflow:hidden;
+    background:var(--green-deep);
+    color:var(--cream);
+    padding:clamp(2.6rem,5vw,3.8rem) clamp(1.5rem,4vw,4rem);
+    display:grid;
+    grid-template-columns:1fr 1.1fr;
+    gap:clamp(2rem,5vw,4rem);
+    align-items:center;
+  }
+  .connect::after{
+    content:"";
+    position:absolute; right:-40px; bottom:-60px;
+    width:340px; height:280px;
+    background:radial-gradient(closest-side, rgba(184,155,102,.10), transparent 70%);
+    pointer-events:none;
+  }
+  .connect__eyebrow{
+    font-size:.82rem; letter-spacing:.34em; font-weight:500;
+    color:var(--gold-soft); margin-bottom:1.4rem;
+  }
+  .connect__text{
+    font-size:.95rem; font-weight:300;
+    color:#D7D8CB; max-width:24rem;
+  }
+
+  .signup{ width:100%; }
+  .signup__row{
+    display:flex;
+    border:1px solid var(--gold);
+    background:transparent;
+  }
+  .signup input{
+    flex:1;
+    background:transparent;
+    border:none;
+    padding:1rem 1.2rem;
+    color:var(--cream);
+    font-family:var(--sans);
+    font-size:.92rem;
+    outline:none;
+  }
+  .signup input::placeholder{ color:#B7BAA9; }
+  .signup button{
+    background:var(--gold);
+    color:var(--green-deep);
+    border:none;
+    padding:0 1.8rem;
+    font-family:var(--sans);
+    font-size:.78rem; letter-spacing:.18em; font-weight:600;
+    cursor:pointer;
+    transition:background .25s ease;
+    white-space:nowrap;
+  }
+  .signup button:hover{ background:var(--gold-soft); }
+  .signup__note{
+    font-size:.82rem; font-weight:300; color:#AFB2A2;
+    margin-top:1rem;
+  }
+  .signup__msg{
+    font-size:.92rem; color:var(--gold-soft);
+    margin-top:.4rem; font-weight:400;
+  }
+
+  /* ---------- FOOTER ---------- */
+  .foot{
+    background:var(--cream);
+    display:flex; align-items:center; justify-content:space-between;
+    flex-wrap:wrap; gap:1rem;
+    padding:1.4rem clamp(1.5rem,4vw,4rem);
+    font-size:.82rem;
+  }
+  .foot__brand{ font-family:var(--serif); letter-spacing:.34em; color:var(--ink); }
+  .foot__mail{ color:var(--ink-soft); }
+  .foot__mail a{ color:inherit; text-decoration:none; }
+  .foot__mail a:hover{ color:var(--gold); }
+  .foot__social{ display:flex; gap:.9rem; }
+  .foot__social a{ color:var(--ink); display:flex; }
+  .foot__social svg{ width:22px; height:22px; }
+  .foot__social a:hover{ color:var(--gold); }
+
+  /* ---------- LOAD ANIMATION ---------- */
+  .reveal{ opacity:0; transform:translateY(14px); animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards; }
+  .d1{animation-delay:.05s} .d2{animation-delay:.18s} .d3{animation-delay:.30s}
+  .d4{animation-delay:.42s} .d5{animation-delay:.54s} .d6{animation-delay:.66s}
+  @keyframes rise{ to{ opacity:1; transform:none; } }
+
+  @media (prefers-reduced-motion:reduce){
+    .reveal{ animation:none; opacity:1; transform:none; }
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width:880px){
+    .top{ grid-template-columns:1fr; }
+    .top__media{ order:-1; min-height:42vh; }
+    .features{ grid-template-columns:repeat(2,1fr); gap:2.4rem 0; }
+    .feature:nth-child(2){ border-right:none; }
+    .feature{ border-bottom:none; }
+    .connect{ grid-template-columns:1fr; }
+  }
+  @media (max-width:520px){
+    .features{ grid-template-columns:1fr; }
+    .feature{ border-right:none; border-bottom:1px solid var(--line); padding-bottom:2rem; }
+    .feature:last-child{ border-bottom:none; padding-bottom:0; }
+    .signup__row{ flex-direction:column; }
+    .signup button{ padding:.9rem; }
+    .foot{ justify-content:center; text-align:center; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- ===== TOP ===== -->
+  <header class="top">
+    <div class="top__content">
+      <div class="logo reveal d1">R<span>|</span>S</div>
+      <h1 class="brand reveal d1">RAW<br>SPACE</h1>
+      <p class="tagline reveal d2">FOOD. PLANET. EXPERIENCE.</p>
+      <div class="rule reveal d2"></div>
+      <h2 class="headline reveal d3">Giving food strategy<br>a seat at the table.</h2>
+      <p class="lede reveal d3">We help organisations use food to drive culture, performance, experience and long-term commercial value.</p>
+      <p class="pillars-inline reveal d4">
+        TRANSFORMATION <span class="dot">•</span> REGENERATIVE THINKING<br>
+        COMMUNICATION &amp; STORYTELLING
+      </p>
+      <div class="coming reveal d5">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21C6 18 4.5 10.5 12 3c7.5 7.5 6 15 0 18Z"/>
+          <path d="M12 21V7"/>
+        </svg>
+        OUR SITE IS COMING SOON
+      </div>
+    </div>
+    <div class="top__media reveal d2" role="img" aria-label="A plated dish of greens, roasted vegetables and burrata"></div>
+  </header>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features">
+    <div class="feature">
+      <div class="feature__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 22C5 18.5 3.5 10 12 2c8.5 8 7 16.5 0 20Z"/>
+          <path d="M12 22V6"/>
+        </svg>
+      </div>
+      <h3 class="feature__title">TRANSFORMATION</h3>
+      <p class="feature__desc">Aligning strategy, culture and operations to create meaningful and lasting change.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 21v-9"/>
+          <path d="M12 14C8 14 5.5 11 5.5 7 9 7 12 9.5 12 13"/>
+          <path d="M12 14c4 0 6.5-3 6.5-7C15 7 12 9.5 12 13"/>
+          <path d="M12 6V3"/>
+        </svg>
+      </div>
+      <h3 class="feature__title">FOOD STRATEGY</h3>
+      <p class="feature__desc">Future-facing food concepts that drive commercial performance and cultural value.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="8" stroke-dasharray="1 3"/>
+          <circle cx="12" cy="4" r="1.4" fill="currentColor" stroke="none"/>
+          <circle cx="20" cy="12" r="1.4" fill="currentColor" stroke="none"/>
+          <circle cx="12" cy="20" r="1.4" fill="currentColor" stroke="none"/>
+          <circle cx="4" cy="12" r="1.4" fill="currentColor" stroke="none"/>
+        </svg>
+      </div>
+      <h3 class="feature__title">REGENERATIVE<br>THINKING</h3>
+      <p class="feature__desc">Designing systems that restore nature, support communities and build resilience.</p>
+    </div>
+
+    <div class="feature">
+      <div class="feature__icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 6h16a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 20 17h-8l-4 3v-3H4a1.5 1.5 0 0 1-1.5-1.5v-8A1.5 1.5 0 0 1 4 6Z"/>
+          <path d="M9 12c1.5-2 4.5-2 6 0"/>
+        </svg>
+      </div>
+      <h3 class="feature__title">COMMUNICATION &amp;<br>STORYTELLING</h3>
+      <p class="feature__desc">Bringing clarity to purpose and turning stories into connection and action.</p>
+    </div>
+  </section>
+
+  <!-- ===== CONNECT ===== -->
+  <section class="connect">
+    <div>
+      <p class="connect__eyebrow">STAY CONNECTED</p>
+      <p class="connect__text">Be the first to know when we launch — insights, stories and resources on the future of food.</p>
+    </div>
+    <div>
+      <form class="signup" id="signup">
+        <div class="signup__row">
+          <input type="email" id="email" name="email" required placeholder="Your email address" aria-label="Your email address">
+          <button type="submit">NOTIFY ME</button>
+        </div>
+        <p class="signup__note">We respect your inbox. No spam, ever.</p>
+        <p class="signup__msg" id="signupMsg" hidden>Thank you — we'll be in touch.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="foot">
+    <div class="foot__brand">RAW SPACE</div>
+    <div class="foot__mail">Email: <a href="mailto:paulaoneill@me.com">paulaoneill@me.com</a></div>
+    <div class="foot__social">
+      <a href="#" aria-label="Instagram" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="3" y="3" width="18" height="18" rx="5"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+        </svg>
+      </a>
+      <a href="#" aria-label="LinkedIn" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4">
+          <rect x="3" y="3" width="18" height="18" rx="3"/>
+          <path d="M7 10v7" stroke-linecap="round"/>
+          <circle cx="7" cy="7" r="1" fill="currentColor" stroke="none"/>
+          <path d="M11 17v-4a2.5 2.5 0 0 1 5 0v4" stroke-linecap="round"/>
+          <path d="M11 17v-7" stroke-linecap="round"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+
+<script>
+  // --- Email capture ---------------------------------------------------------
+  // To store sign-ups for real, create a free Formspree form (https://formspree.io),
+  // then paste its endpoint below in place of YOUR_FORM_ID.
+  // Until then, the button opens the visitor's email app addressed to you.
+  const FORM_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID";
+
+  const form = document.getElementById('signup');
+  const email = document.getElementById('email');
+  const msg = document.getElementById('signupMsg');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const value = email.value.trim();
+    if (!value) return;
+
+    if (FORM_ENDPOINT.includes('YOUR_FORM_ID')) {
+      const subject = encodeURIComponent('Notify me about Raw Space');
+      const body = encodeURIComponent('Please add me to your launch list: ' + value);
+      window.location.href = `mailto:paulaoneill@me.com?subject=${subject}&body=${body}`;
+      return;
+    }
+
+    try {
+      const res = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      });
+      if (res.ok) {
+        form.querySelector('.signup__row').hidden = true;
+        document.querySelector('.signup__note').hidden = true;
+        msg.hidden = false;
+      } else {
+        msg.textContent = 'Something went wrong — please email paulaoneill@me.com';
+        msg.hidden = false;
+      }
+    } catch {
+      msg.textContent = 'Something went wrong — please email paulaoneill@me.com';
+      msg.hidden = false;
+    }
+  });
+</script>
+</body>
+</html>
